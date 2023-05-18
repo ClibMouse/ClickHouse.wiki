@@ -21,7 +21,7 @@ Before running the script, ensure that you have the following information and de
 - The owner or organization name of the GitHub repository.
 - The name of the GitHub repository.
 - An access token or authentication token used for GitHub API operations.
-- Optional: Labels to be associated with the self-hosted runner for GitHub Actions.
+- Labels to be associated with the self-hosted runner for GitHub Actions.
 
 ### Usage
 
